@@ -150,7 +150,7 @@ Zomato-Data-Analysis/
 
 ## 👨‍💻 Author
 
-**Nithin Reddy**
+**JAYA NITHIN REDDY **
 
 - GitHub: [@jayanithinreddy](https://github.com/jayanithinreddy)
 
